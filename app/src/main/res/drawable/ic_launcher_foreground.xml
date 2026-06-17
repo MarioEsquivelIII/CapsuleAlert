@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple capsule glyph centered in the adaptive-icon safe zone. -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-45">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M40,38 m-10,0 a10,10 0 1,0 20,0 l0,32 a10,10 0 1,1 -20,0 z" />
+        <path
+            android:fillColor="#B2DFDB"
+            android:pathData="M40,38 m-10,0 a10,10 0 0,1 20,0 l0,16 l-20,0 z" />
+    </group>
+</vector>

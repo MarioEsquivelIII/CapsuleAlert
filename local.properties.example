@@ -1,0 +1,9 @@
+# Copy this file to local.properties and fill in real values.
+# local.properties is git-ignored and must never be committed.
+
+# Android SDK location (Android Studio sets this automatically).
+sdk.dir=C\:\\Users\\YOUR_USER\\AppData\\Local\\Android\\Sdk
+
+# Supabase project credentials (Project Settings -> API).
+SUPABASE_URL=https://YOUR_PROJECT.supabase.co
+SUPABASE_ANON_KEY=YOUR_PUBLIC_ANON_KEY
